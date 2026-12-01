@@ -7,6 +7,7 @@ install:
 
 run: install
 	uv run python src/ft_quantum/$(EX)
+	uv run --env-file .env python src/ft_quantum/$(EX)
 
 debug: install
 	uv run python pdb src/ft_quantum/$(EX)
