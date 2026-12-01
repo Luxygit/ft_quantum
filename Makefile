@@ -9,7 +9,7 @@ run: install
 	uv run python src/ft_quantum/$(EX)
 
 debug: install
-	uv run python -m pdb src/ft_quantum/$(EX)
+	uv run python pdb src/ft_quantum/$(EX)
 
 clean:
 	rm -rf .mypy_cache dist build *.egg-info
